@@ -1,0 +1,23 @@
+# Концы строк в рабочей копии — одни и те же при любых настройках git
+# (в том числе core.autocrlf=true, как в Windows по умолчанию).
+* text=auto
+
+# Файлы базы — с CRLF, байт в байт как в книге.
+*.sql text eol=crlf
+# Дамп — как его пишет pg_dump, с LF.
+dump/*.sql text eol=lf
+
+# Скрипт выполняет sh внутри контейнера: возврат каретки там — ошибка.
+*.sh text eol=lf
+# Данные для \copy из узла 6.5 — UTF-8 с LF.
+*.csv text eol=lf
+
+*.yml text eol=lf
+*.md text eol=lf
+LICENSE text eol=lf
+*.svg text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+
+*.zip binary
+*.png binary

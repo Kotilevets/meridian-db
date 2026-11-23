@@ -1,0 +1,11 @@
+# Свои настройки docker compose (MERIDIAN_PORT, MERIDIAN_CONTAINER)
+.env
+
+# Служебные файлы систем и редакторов
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
